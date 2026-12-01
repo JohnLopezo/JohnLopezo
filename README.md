@@ -17,15 +17,7 @@
 
 ### 🛠️ Tecnologías
 
-<p align="center"><b>⚙️ Backend</b><br><img src="https://skillicons.dev/icons?i=cs,dotnet,php" alt="C#, .NET, PHP"></p>
-
-<p align="center"><b>🗄️ Bases de datos</b><br><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="48" height="48"></p>
-
-<p align="center"><b>🎨 Frontend</b><br><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="HTML, CSS, JavaScript, Bootstrap"></p>
-
-<p align="center"><b>🎮 Móvil y juegos</b><br><img src="https://skillicons.dev/icons?i=flutter,unity" alt="Flutter, Unity"></p>
-
-<p align="center"><b>🧰 Herramientas</b><br><img src="https://skillicons.dev/icons?i=git,github,visualstudio" alt="Git, GitHub, Visual Studio"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=cs,dotnet,php,postgres&perline=4" alt="C#, .NET, PHP, PostgreSQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="48" height="48" hspace="6"><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,flutter,unity,git,github,visualstudio&perline=9" alt="HTML, CSS, JavaScript, Bootstrap, Flutter, Unity, Git, GitHub, Visual Studio"></p>
 
 ### 📌 Proyectos destacados
 
