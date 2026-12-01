@@ -17,25 +17,30 @@
 
 ### 🛠️ Tecnologías
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-</p>
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio">
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="170"><b>⚙️ Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cs,dotnet,php" alt="C#, .NET, PHP"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🗄️ Bases de datos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="48" height="48"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🎨 Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="HTML, CSS, JavaScript, Bootstrap"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🎮 Móvil y juegos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,unity" alt="Flutter, Unity"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧰 Herramientas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,visualstudio" alt="Git, GitHub, Visual Studio"></td>
+  </tr>
+</table>
+</div>
 
 ### 📌 Proyectos destacados
 
