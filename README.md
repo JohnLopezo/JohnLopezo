@@ -17,30 +17,15 @@
 
 ### 🛠️ Tecnologías
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="170"><b>⚙️ Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=cs,dotnet,php" alt="C#, .NET, PHP"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🗄️ Bases de datos</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="48" height="48"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🎨 Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="HTML, CSS, JavaScript, Bootstrap"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🎮 Móvil y juegos</b></td>
-    <td><img src="https://skillicons.dev/icons?i=flutter,unity" alt="Flutter, Unity"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧰 Herramientas</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,visualstudio" alt="Git, GitHub, Visual Studio"></td>
-  </tr>
-</table>
-</div>
+<p align="center"><b>⚙️ Backend</b><br><img src="https://skillicons.dev/icons?i=cs,dotnet,php" alt="C#, .NET, PHP"></p>
+
+<p align="center"><b>🗄️ Bases de datos</b><br><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="48" height="48"></p>
+
+<p align="center"><b>🎨 Frontend</b><br><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="HTML, CSS, JavaScript, Bootstrap"></p>
+
+<p align="center"><b>🎮 Móvil y juegos</b><br><img src="https://skillicons.dev/icons?i=flutter,unity" alt="Flutter, Unity"></p>
+
+<p align="center"><b>🧰 Herramientas</b><br><img src="https://skillicons.dev/icons?i=git,github,visualstudio" alt="Git, GitHub, Visual Studio"></p>
 
 ### 📌 Proyectos destacados
 
